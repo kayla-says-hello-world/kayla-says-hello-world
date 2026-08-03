@@ -30,7 +30,7 @@
 
 👉 [Explore verified frontier engineering opportunities](https://github.com/kayla-says-hello-world/frontier-engineering-opportunities)
 
-客户身份有时会因委托与保密边界暂不在 GitHub 公开。我会在你明确愿意了解后，通过私密渠道说明公司、岗位与完整条件。了解机会不等于同意被推荐，你始终可以继续、稍后再聊或暂不考虑。
+客户身份有时会因委托与保密边界暂不在 GitHub 公开。我会在你愿意进一步交流后，通过私密渠道说明公司、岗位与完整条件。
 
 ## Say hello
 
